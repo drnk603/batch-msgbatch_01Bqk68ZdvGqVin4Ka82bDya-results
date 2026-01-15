@@ -144,8 +144,8 @@
       const linkPath = link.getAttribute('href');
       if (!linkPath) return;
 
-      const normalized = linkPath.replace(/^.//g, '').replace(/^/+/g, '/');
-      const current = currentPath.replace(/^/+/g, '/');
+      const normalized = linkPath.replace(/^.\//g, '').replace(/^\/+/g, '/');
+      const current = currentPath.replace(/^\/+/g, '/');
 
       if (
         (current === '/' && (normalized === '/' || normalized === '/index.html')) ||

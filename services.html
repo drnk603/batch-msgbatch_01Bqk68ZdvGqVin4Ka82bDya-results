@@ -1,4 +1,33 @@
 <!DOCTYPE html><html lang="de"><head>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://domain.com/#website",
+      "url": "https://domain.com",
+      "name": "domain"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://domain.com/#org",
+      "name": "domain",
+      "url": "https://domain.com"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://domain.com/services.html",
+      "url": "https://domain.com/services.html",
+      "name": "domain",
+      "isPartOf": {
+        "@id": "https://domain.com/#website"
+      },
+      "inLanguage": "de"
+    }
+  ]
+}
+</script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Unsere Dienstleistungen - ReiseVision | Premium Reiseerlebnisse</title>
@@ -12,28 +41,50 @@
   <link rel="stylesheet" href="style.css">
   <link rel="icon" type="image/png" href="/favicon.png">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
- </head>
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+<link rel="stylesheet" href="./header-footer.css">
+</head>
  <body>
-  <header class="l-header navbar navbar-expand-md sticky-top bg-white border-bottom">
-   <div class="container-fluid">
-    <a class="navbar-brand c-logo" href="/" aria-label="Meridian Reisen Startseite"> 
-     <svg class="c-logo__img" width="150" height="40" viewBox="0 0 150 40" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Meridian Reisen Logo">
+  <header class="dr-header" aria-label="Primary navigation">
+  <div class="dr-header-inner">
+    <div class="dr-header-left">
+      <div class="dr-header-logo" aria-label="Meridian Reisen">
+        <div class="dr-header-logo-mark">
+          <div class="dr-header-logo-glow"></div>
+          <div class="dr-header-logo-ring"></div>
+        </div>
+        <div class="dr-header-logo-visual">
+          <svg class="c-logo__img" width="150" height="40" viewBox="0 0 150 40" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Meridian Reisen Logo">
       <rect width="150" height="40" fill="#000000"></rect> <text x="75" y="25" font-family="monospace" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">MERIDIAN</text>
-     </svg> 
-    </a>
-    <button class="navbar-toggler c-nav__toggle" type="button" aria-controls="mainNav" aria-expanded="false" aria-label="Navigation umschalten"><span class="navbar-toggler-icon"></span></button>
-    <div class="collapse navbar-collapse" id="mainNav">
-     <nav class="navbar-nav ms-auto c-nav" aria-label="Hauptnavigation">
-      <ul class="navbar-nav c-nav__list">
-       <li class="nav-item c-nav__item"><a class="nav-link" href="/" aria-current="page">Startseite</a></li>
-       <li class="nav-item c-nav__item"><a class="nav-link" href="about.html">Über uns</a></li>
-       <li class="nav-item c-nav__item"><a class="nav-link" href="services.html">Dienstleistungen</a></li>
-       <li class="nav-item c-nav__item"><a class="nav-link c-nav__cta" href="#contact-form">Kontakt</a></li>
-      </ul>
-     </nav>
+     </svg>
+        </div>
+      </div>
     </div>
-   </div>
-  </header>
+    <div class="dr-header-right">
+      <nav class="dr-nav" aria-label="Main">
+        <ul class="dr-nav-list">
+          <li class="dr-nav-item"><a class="dr-nav-link" href="./index.html">Home</a></li>
+          <li class="dr-nav-item"><a class="dr-nav-link" href="./about.html">About</a></li>
+          <li class="dr-nav-item"><a class="dr-nav-link" href="./services.html">Services</a></li>
+        </ul>
+      </nav>
+      <button class="dr-nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="dr-header-nav-menu">
+        <span class="dr-nav-toggle-bar"></span>
+        <span class="dr-nav-toggle-bar"></span>
+      </button>
+    </div>
+  </div>
+  <div class="dr-header-nav-panel" id="dr-header-nav-menu">
+    <nav class="dr-nav-panel-nav" aria-label="Mobile main">
+      <ul class="dr-nav-panel-list">
+        <li class="dr-nav-panel-item"><a class="dr-nav-panel-link" href="./index.html">Home</a></li>
+        <li class="dr-nav-panel-item"><a class="dr-nav-panel-link" href="./about.html">About</a></li>
+        <li class="dr-nav-panel-item"><a class="dr-nav-panel-link" href="./services.html">Services</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
   <a href="#main-content" class="u-sr-only">Zum Hauptinhalt springen</a>
   <main id="main-content">
    <section class="l-section c-hero c-hero--services" style="scroll-margin-top: var(--header-h);">
@@ -258,7 +309,46 @@
          <p class="card-text mb-3">Ein frisch verheiratetes Paar wünschte sich eine private und romantische Auszeit. Wir organisierten eine luxuriöse Berghütte mit Panoramablick, private Candlelight-Dinner und Helikopter-Rundflüge.</p>
          <blockquote class="blockquote mt-auto">
           <p class="small mb-2">"Die perfekte Flitterwochen-Erfahrung! Jedes Detail war durchdacht."</p>
-          <footer class="blockquote-footer">Sophie &amp; Lukas M.</footer>
+          <footer class="dr-footer" aria-label="Site footer">
+  <div class="dr-footer-inner">
+    <div class="dr-footer-main">
+      <div class="dr-footer-brand-block">
+        <div class="dr-footer-brand-mark" aria-hidden="true">
+          <div class="dr-footer-brand-orbit"></div>
+          <div class="dr-footer-brand-core"></div>
+        </div>
+        <div class="dr-footer-brand-text">domain</div>
+        <div class="dr-footer-domain-text">domain.com</div>
+      </div>
+      <div class="dr-footer-nav-block" aria-label="Footer navigation">
+        <h2 class="dr-footer-heading">Explore</h2>
+        <nav class="dr-footer-nav" aria-label="Primary">
+          <ul class="dr-footer-nav-list">
+            <li class="dr-footer-nav-item"><a class="dr-footer-nav-link" href="./index.html">Home</a></li>
+            <li class="dr-footer-nav-item"><a class="dr-footer-nav-link" href="./about.html">About</a></li>
+            <li class="dr-footer-nav-item"><a class="dr-footer-nav-link" href="./services.html">Services</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="dr-footer-legal-block" aria-label="Legal navigation">
+        <h2 class="dr-footer-heading">Legal</h2>
+        <nav class="dr-footer-legal-nav" aria-label="Legal">
+          <ul class="dr-footer-legal-list">
+            <li class="dr-footer-legal-item"><a class="dr-footer-legal-link" href="./cookie_policy.html">Cookie Policy</a></li>
+            <li class="dr-footer-legal-item"><a class="dr-footer-legal-link" href="./privacy.html">Privacy</a></li>
+            <li class="dr-footer-legal-item"><a class="dr-footer-legal-link" href="./services.html">Services</a></li>
+            <li class="dr-footer-legal-item"><a class="dr-footer-legal-link" href="./terms_and_conditions.html">Terms And Conditions</a></li>
+            <li class="dr-footer-legal-item"><a class="dr-footer-legal-link" href="./terms_of_services.html">Terms Of Services</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+    <div class="dr-footer-meta">
+      <p class="dr-footer-disclaimer">The information provided on domain.com is for general informational purposes only and does not constitute legal, financial, or professional advice. While domain strives to keep content accurate and up to date, no representation or warranty, express or implied, is made regarding its completeness, reliability, or suitability for any purpose. Any reliance you place on information from domain.com is strictly at your own risk. domain shall not be liable for any loss or damage arising from the use of, or reliance on, the content or services made available through domain.com.</p>
+      <p class="dr-footer-copy">© <span class="dr-footer-copy-name">domain</span>. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
          </blockquote>
         </div>
        </div>
@@ -469,4 +559,13 @@
   </footer>
   <script src="script.js" defer=""></script>
  
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script>
+if (typeof AOS !== "undefined" && !window.__AOS_INITIALIZED__) {
+  AOS.init({ once: true, duration: 700, easing: "ease-out-cubic" });
+  window.__AOS_INITIALIZED__ = true;
+}
+</script>
+<script src="./header-footer.js"></script>
+<script src="./consent.js"></script>
 </body></html>
